@@ -1,0 +1,52 @@
+body {
+    width: 60em;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: 1fr; 
+    grid-gap: .5%; 
+  }
+  
+  section {
+    padding: 2em;
+    margin: 1em;
+  }
+  
+  #green {
+    width: 100%;
+    background-color: #8ffda7;
+    grid-column: span 3;
+  }
+  
+  #orange {
+    background-color: #ffc788;
+    grid-column: span 2;
+  }
+  
+  #yellow {
+    background-color: #ffff92;
+    aspect-ratio: 1; 
+  }
+  
+  #red {
+    background-color: #ff919c;
+    aspect-ratio: 1; 
+  }
+  
+  #blue {
+    background-color: #98d2ff;
+    grid-row: span 2;
+    width: 100%;
+  }
+  ul {
+    padding: 0;
+    display: grid; 
+    grid-template-columns: repeat(2, 1fr); 
+  }
+  
+  li {
+    background-color: white;
+    padding: 1em;
+    display: block;
+    margin: 0.5em; 
+  }
