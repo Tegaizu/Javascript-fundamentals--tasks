@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <ul>
+        <li>1</li>
+        <li>2</li>
+        <li>3</li>
+    </ul>
+    <script>
+        // Get the parent element of ul
+        const parentOfUl = document.querySelector('ul').parentNode;
+        console.log('Parent element of ul:', parentOfUl);
+
+        // Get the second child element of ul
+        const secondChildOfUl = document.querySelector('ul').children[1];
+        console.log('Second child element of ul:', secondChildOfUl);
+
+        // Get the next sibling element of the second li
+        const nextSiblingOfSecondLi = document.querySelector('ul li:nth-child(2)').nextElementSibling;
+        console.log('Next sibling element of the second li:', nextSiblingOfSecondLi);
+
+        // Get the previous sibling element of the second li
+        const prevSiblingOfSecondLi = document.querySelector('ul li:nth-child(2)').previousElementSibling;
+        console.log('Previous sibling element of the second li:', prevSiblingOfSecondLi);
+    </script>
+</body>
+
+</html>
