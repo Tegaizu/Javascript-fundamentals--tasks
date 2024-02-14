@@ -15,19 +15,24 @@
     </ul>
     <script>
         // Get the parent element of ul
-        const parentOfUl = document.querySelector('ul').parentNode;
-        console.log('Parent element of ul:', parentOfUl);
+        const html = document.documentElement;
+        console.log('Parent element of ul:', html.children);
 
         // Get the second child element of ul
-        const secondChildOfUl = document.querySelector('ul').children[1];
-        console.log('Second child element of ul:', secondChildOfUl);
+        const body = html.children[1];
+
+
+        const ul = body.children[0];
+
+        const myLi = ul.children[1];
+        console.log('Second child element of ul:', myLi);
 
         // Get the next sibling element of the second li
-        const nextSiblingOfSecondLi = document.querySelector('ul li:nth-child(2)').nextElementSibling;
+        const nextSiblingOfSecondLi = myLi.nextElementSibling;
         console.log('Next sibling element of the second li:', nextSiblingOfSecondLi);
 
         // Get the previous sibling element of the second li
-        const prevSiblingOfSecondLi = document.querySelector('ul li:nth-child(2)').previousElementSibling;
+        const prevSiblingOfSecondLi = myLi.previousElementSibling;
         console.log('Previous sibling element of the second li:', prevSiblingOfSecondLi);
     </script>
 </body>
