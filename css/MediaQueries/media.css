@@ -1,0 +1,46 @@
+.container{
+    display: flex;
+  }
+  
+  .card {
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    margin: 20px;
+    padding: 20px;
+  }
+  
+  .card img {
+    width: 100%;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+  }
+  
+  .card-content {
+    padding: 20px 0;
+  }
+  
+  
+  .container {
+    margin-top: 20px;
+  }
+  
+  @media screen and (max-width: 768px) {
+    .container{
+        display: none;
+    }
+    .card {
+        width: 45%; 
+        margin-right: 5%; 
+        float: left; 
+    }
+  }
+  
+  @media screen and (max-width: 375px) {
+    .container {
+        display: none;
+    }
+
+    card {
+        width: 100%; 
+    }
+  }
