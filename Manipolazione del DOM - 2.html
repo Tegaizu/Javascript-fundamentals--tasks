@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Person Form</title>
+</head>
+<body>
+    <h2>Form</h2>
+    <form id="personForm">
+        <label for="firstName">Firstname:</label>
+        <input type="text" id="firstName" name="firstName">
+        <br><br>
+
+        <label for="Surname">Surname:</label>
+        <input type="text" id="Surname" name="Surname">
+        <br><br>
+
+        <label for="age">age: </label>
+        <input type="text" id="age" name="age">
+        <br><br>
+
+        <button type="button" onclick="createPerson()">Submit</button>
+    </form>
+
+    <script>
+        let createPerson = ()=> {
+            const firstName = document.getElementById("firstName").value;
+            const surname = document.getElementById("Surname").value;
+            const age = document.getElementById("age").value;;
+
+            const person = {
+                firstName : firstName,
+                Surname : surname,
+                age: age
+            };
+
+            let personJson= JSON.stringify(person)
+
+            const form = document.getElementById("personForm")
+            form.setAttribute('data-person', person)
+        }
+    </script>
