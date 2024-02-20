@@ -1,0 +1,47 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manipolazione del DOM</title>
+</head>
+
+<body>
+    <h2>To-Do list</h2>
+    <input type="text" id="itemInput">
+    <button>Add</button>
+    <ul id="itemList"></ul>
+
+    <script>
+        const ul = document.getElementById("itemList");
+        const input = document.getElementById("itemInput");
+        const button = document.querySelector("button");
+
+        button.addEventListener('click', function () {
+
+            const li = document.createElement("li");
+            const checkbox = document.createElement("input")
+            checkbox.type = "checkbox"
+            if (input.value !== "") {
+                li.textContent = input.value; //storing the value of the text content in the element li
+                ul.appendChild(checkbox);
+                ul.appendChild(li);
+
+            } else {
+                alert("The input is empty")
+            }
+
+
+
+
+        })
+
+    </script>
+
+
+</body>
+
+</html>
